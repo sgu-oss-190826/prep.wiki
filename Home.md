@@ -5,7 +5,7 @@
 https://www.goorm.io 접속 후 가입, 컨테이너 생성
 실습 환경을 위해 아래를 참고하여 미리 컨테이너를 신청합니다. 구름 IDE에서는 *악성 목적*의 사용을 방지하기 위해 구름 IDE 사용 목적을 받은 후 승인 후에 컨테이너(실습 환경)를 생성할 수 있습니다.
 
-[image:5FCB7EB2-BD75-4237-80E7-0B0D3B4B3E99-29076-0000AB4F46868D11/0ED6AB1C-D6B6-437F-9A4B-FF5C39F1EB00.png]
+![구름 IDE 대시보드 페이지 캡쳐](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/goorm01.png)
 [구름ID] 메뉴 선택 -> [대시보드] -> [새 컨테이너 생성]
 
 무료 가격 정책을 사용하는 경우에는 구름 IDE 사용 목적을 입력하고 승인되어야 컨테이너를 신청할 수 있습니다.
@@ -18,7 +18,7 @@ https://www.goorm.io 접속 후 가입, 컨테이너 생성
 워크샵 공지: http://cs.sogang.ac.kr/front/cmsboardview.do?currentPage=1&searchField=ALL&searchValue=&searchLowItem=ALL&bbsConfigFK=1745&siteId=cs&pkid=824876
 ```
 
-[image:9E015696-5E81-4BA2-907A-7F7926BCC81B-29076-0000AB784E48464A/53D0AF6D-A3D6-4EEF-B985-4CF989487F9C.png]
+![구름 IDE 사용목적 제출 캡쳐](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/goorm02.png)
 사용 목적을 입력한 후 [제출]을 클릭해 주세요.
 
 
