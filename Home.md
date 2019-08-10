@@ -2,8 +2,11 @@
 
 ## 1. 구름 IDE
 구름 서비스에 가입하고, 컨테이너 사용 신청하기  
-https://www.goorm.io 접속 후 가입, 컨테이너 생성
-실습 환경을 위해 아래를 참고하여 미리 컨테이너를 신청합니다. 구름 IDE에서는 *악성 목적*의 사용을 방지하기 위해 구름 IDE 사용 목적을 받은 후 승인 후에 컨테이너(실습 환경)를 생성할 수 있습니다.
+구름 IDE는 웹 브라우저 환경에서 Eclipse, IntelliJ와 같은 IDE를 제공해주는 서비스입니다. 
+![구름 IDE 실행 모습 캡쳐](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/goorm03.png)
+
+1. https://www.goorm.io 접속 후 가입, 컨테이너 생성
+    실습 환경을 위해 아래를 참고하여 미리 컨테이너를 신청합니다. 구름 IDE에서는 *악성 목적*의 사용을 방지하기 위해 구름 IDE 사용 목적을 받은 후 승인 후에 컨테이너(실습 환경)를 생성할 수 있습니다.
 
 ![구름 IDE 대시보드 페이지 캡쳐](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/goorm01.png)
 [구름ID] 메뉴 선택 -> [대시보드] -> [새 컨테이너 생성]
