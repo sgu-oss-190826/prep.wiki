@@ -23,3 +23,14 @@ https://www.goorm.io 접속 후 가입, 컨테이너 생성
 
 
 ## 2. GitHub 가입
+[https://github.com](https://github.com) 에 접속하여 GitHub 서비스에 가입해 주세요.
+
+## 3. Source Tree 다운로드 및 설치
+https://www.sourcetreeapp.com 에 접속하여 사용하는 운영환경에 맞는 Source Tree를 다운로드 받아 설치해 주세요.  
+Source Tree는 Git을 GUI 환경에서 사용할 수 있는 툴입니다.
+
+## 4. Sublime Text 다운로드 및 설치
+https://www.sublimetext.com 에 접속하여 Sublime Text를 다운로드 받아 설치해주세요.  
+Sublime Text는 텍스트 편집기로 강의에 필수 요소는 아니지만 텍스트 파일 편집 시 여러가지 유용한 기능을 제공합니다.  
+꼭 Sublime Text가 아니어도 되고, 자신에게 익숙한 편집기를 사용하셔도 무방합니다.  
+Sublime Text 외에 `Visual Studio Code`, `Atom`, `Notepad++`, `Bracket` 등의 에디터가 많이 사용됩니다.
