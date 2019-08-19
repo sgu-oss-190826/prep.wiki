@@ -36,3 +36,6 @@ https://www.sublimetext.com 에 접속하여 Sublime Text를 다운로드 받아
 Sublime Text는 텍스트 편집기로 강의에 필수 요소는 아니지만 텍스트 파일 편집 시 여러가지 유용한 기능을 제공합니다.  
 꼭 Sublime Text가 아니어도 되고, 자신에게 익숙한 편집기를 사용하셔도 무방합니다.  
 Sublime Text 외에 `Visual Studio Code`, `Atom`, `Notepad++`, `Bracket` 등의 에디터가 많이 사용됩니다.
+
+## 5. Slack 가입
+https://join.slack.com/t/sgu-opensource/shared_invite/enQtNzIwNTk1MTA3NDI5LTdmZmEzZGI2MmQ4Y2EzZjJhYzVkYWE2ODcxN2MzNGUxZjhkOGY3NTUyNDMzZjk3NWVjNGU0OWQ3ZTc0MDU3OGM
