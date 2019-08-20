@@ -38,4 +38,17 @@ Sublime Text는 텍스트 편집기로 강의에 필수 요소는 아니지만 �
 Sublime Text 외에 `Visual Studio Code`, `Atom`, `Notepad++`, `Bracket` 등의 에디터가 많이 사용됩니다.
 
 ## 5. Slack 가입
-https://join.slack.com/t/sgu-opensource/shared_invite/enQtNzIwNTk1MTA3NDI5LTdmZmEzZGI2MmQ4Y2EzZjJhYzVkYWE2ODcxN2MzNGUxZjhkOGY3NTUyNDMzZjk3NWVjNGU0OWQ3ZTc0MDU3OGM
+Slack은 카카오톡과 같은 메신저로 웹 또는 앱을 설치하여 사용할 수 있습니다.  
+[Slack 초대 링크](https://join.slack.com/t/sgu-opensource/shared_invite/enQtNzIwNTk1MTA3NDI5LTdmZmEzZGI2MmQ4Y2EzZjJhYzVkYWE2ODcxN2MzNGUxZjhkOGY3NTUyNDMzZjk3NWVjNGU0OWQ3ZTc0MDU3OGM) 에 접속하여 이메일로 가입하고 이메일 인증 후 가입을 완료해주세요.
+
+초대 링크에 접속하면 아래와 같은 페이지가 나타납니다.  
+![초대 링크 접속](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/slack01.png)
+
+가입을 위해 이메일 주소를 입력하면 인증 이메일 확인을 요청하는 페이지가 표시됩니다.  
+![이메일 인증 확인](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/slack02.png)
+
+사용하는 이메일 서비스에 접속하여 인증 메일을 확인 후 [Confirm Email] 링크를 클릭해 주세요.  
+![인증 이메일](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/slack03.png)
+
+[Confirm Email] 링크를 클릭하면 가입을 완료하기 위해 Slack에서 사용할 이름과 비밀번호를 입력합니다.  
+![Slack 가입 완료](https://raw.githubusercontent.com/sgu-oss-190826/prep/master/resources/prep/slack04.png)
